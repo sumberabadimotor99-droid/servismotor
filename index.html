@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservasi Servis Motor – Sumber Abadi Motor</title>
+<meta name="description" content="Booking servis motor online di Sumber Abadi Motor. Pilih layanan, tanggal, dan jam, lalu kirim lewat WhatsApp. Tanpa antre lama.">
+<meta property="og:title" content="Reservasi Servis Motor – Sumber Abadi Motor">
+<meta property="og:description" content="Booking servis motor online, cukup 1 menit lewat WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14213d;--muted:#55607a;--brand:#e63946;--brand-d:#c42a36;--ok:#1b7f4b;--line:#dfe3ea;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+header{background:var(--ink);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px}
+.logo{font-weight:800;letter-spacing:.2px}
+.logo span{color:var(--brand)}
+header a.top{color:#fff;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.hero{background:var(--ink);color:#fff;padding:28px 0 44px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 12px}
+.hero p{margin:0 0 22px;color:#d6dcea}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;font-size:1.05rem;text-decoration:none;border:0;cursor:pointer;width:100%}
+.btn:hover{background:var(--brand-d)}
+.btn.alt{background:transparent;border:2px solid #fff;margin-top:10px}
+:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+section{padding:34px 0}
+h2{font-size:1.4rem;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.steps{display:grid;gap:12px;margin:0;list-style:none}
+.steps li{display:flex;gap:12px;align-items:flex-start}
+.steps b{flex:none;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.row{display:grid;gap:0 12px;grid-template-columns:1fr 1fr}
+.hint{font-size:.9rem;color:var(--muted);margin:6px 0 0}
+.err{color:var(--brand-d);font-weight:600;margin:12px 0 0;min-height:1.2em}
+#kirim{margin-top:18px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;font-weight:600}
+.svc small{display:block;font-weight:400;color:var(--muted)}
+table{width:100%;border-collapse:collapse}
+td{padding:8px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600}
+footer{background:var(--ink);color:#b9c2d6;padding:26px 0 40px;font-size:.95rem}
+footer a{color:#fff}
+@media (max-width:420px){.row{grid-template-columns:1fr}h1{font-size:1.7rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Sumber Abadi <span>Motor</span></div>
+    <a class="top" href="#reservasi">Reservasi</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <h1>Servis motor tanpa antre lama.</h1>
+    <p>Pilih layanan, tanggal, dan jam. Kirim lewat WhatsApp, kami konfirmasi jadwalnya.</p>
+    <a class="btn" href="#reservasi">Reservasi Sekarang</a>
+  </div>
+</div>
+
+<section id="cara">
+  <div class="wrap">
+    <h2>Caranya gampang</h2>
+    <ol class="steps card">
+      <li><b>1</b><div>Isi form singkat di bawah (kurang dari 1 menit).</div></li>
+      <li><b>2</b><div>Tekan tombol kirim, WhatsApp terbuka dengan pesan yang sudah terisi.</div></li>
+      <li><b>3</b><div>Kami balas untuk konfirmasi jadwal. Datang sesuai jam yang disepakati.</div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="reservasi" style="padding-top:0">
+  <div class="wrap">
+    <h2>Form Reservasi</h2>
+    <div class="card" id="rsv" role="group" aria-label="Form reservasi servis">
+      <label for="nama">Nama</label>
+      <input id="nama" type="text" autocomplete="name" placeholder="Nama kamu">
+
+      <label for="hp">Nomor HP / WhatsApp</label>
+      <input id="hp" type="tel" inputmode="tel" autocomplete="tel" placeholder="0812xxxxxxx">
+
+      <div class="row">
+        <div>
+          <label for="motor">Jenis motor</label>
+          <input id="motor" type="text" placeholder="Contoh: Honda Beat 2020">
+        </div>
+        <div>
+          <label for="plat">Plat nomor <span style="font-weight:400;color:var(--muted)">(opsional)</span></label>
+          <input id="plat" type="text" autocapitalize="characters" placeholder="B 1234 XYZ">
+        </div>
+      </div>
+
+      <label for="layanan">Layanan</label>
+      <select id="layanan">
+        <option value="">Pilih layanan…</option>
+        <option>Servis rutin / ganti oli</option>
+        <option>Tune up</option>
+        <option>Servis rem</option>
+        <option>Ganti ban / servis roda</option>
+        <option>Kelistrikan / aki</option>
+        <option>Servis CVT / transmisi</option>
+        <option>Ganti sparepart</option>
+        <option>Lainnya / belum tahu (cek dulu)</option>
+      </select>
+
+      <div class="row">
+        <div>
+          <label for="tgl">Tanggal</label>
+          <input id="tgl" type="date">
+        </div>
+        <div>
+          <label for="jam">Jam</label>
+          <select id="jam">
+            <option value="">Pilih jam…</option>
+            <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option>
+            <option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="catatan">Keluhan / catatan <span style="font-weight:400;color:var(--muted)">(opsional)</span></label>
+      <textarea id="catatan" placeholder="Contoh: mesin kasar, rem bunyi"></textarea>
+
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" id="kirim" type="button">Kirim Reservasi via WhatsApp</button>
+      <p class="hint">Reservasi baru sah setelah kami konfirmasi lewat WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Layanan kami</h2>
+    <div class="grid">
+      <div class="svc">Servis rutin<small>Ganti oli &amp; cek menyeluruh</small></div>
+      <div class="svc">Tune up<small>Mesin lebih halus</small></div>
+      <div class="svc">Rem<small>Kampas &amp; minyak rem</small></div>
+      <div class="svc">Ban &amp; roda<small>Ganti &amp; tambal</small></div>
+      <div class="svc">Kelistrikan<small>Aki, lampu, kelistrikan</small></div>
+      <div class="svc">CVT<small>Transmisi matic</small></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Jam buka &amp; lokasi</h2>
+    <div class="card">
+      <table>
+        <tr><td>Senin – Sabtu</td><td>08:00 – 17:00</td></tr>
+        <tr><td>Minggu</td><td>Tutup</td></tr>
+      </table>
+      <p class="hint" style="margin-top:12px">Alamat: <b>[isi alamat bengkel]</b></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="thn">2026</span> Sumber Abadi Motor</div>
+    <div style="margin-top:6px">Tanya dulu? <a id="wa-footer" href="#" target="_blank" rel="noopener">Chat WhatsApp</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // ===== ISI NOMOR WHATSAPP BENGKEL DI SINI =====
+  // Format internasional tanpa + dan tanpa 0 di depan. Contoh: 0812xxxxxxx -> 62812xxxxxxx
+  var WA_NUMBER = "";
+  // ==============================================
+
+  var $ = function (id) { return document.getElementById(id); };
+  $("thn").textContent = new Date().getFullYear();
+
+  var tgl = $("tgl");
+  var d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+  tgl.min = d.toISOString().slice(0, 10);
+
+  var f = $("wa-footer");
+  if (WA_NUMBER) { f.href = "https://wa.me/" + WA_NUMBER; } else { f.removeAttribute("target"); }
+
+  function fmtTgl(v) {
+    var p = v.split("-");
+    var hari = ["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
+    var dt = new Date(+p[0], +p[1] - 1, +p[2]);
+    return hari[dt.getDay()] + ", " + p[2] + "/" + p[1] + "/" + p[0];
+  }
+
+  $("kirim").addEventListener("click", function () {
+    var err = $("err");
+    var v = {
+      nama: $("nama").value.trim(), hp: $("hp").value.trim(), motor: $("motor").value.trim(),
+      plat: $("plat").value.trim(), layanan: $("layanan").value, tgl: tgl.value,
+      jam: $("jam").value, catatan: $("catatan").value.trim()
+    };
+    var kurang = [];
+    if (!v.nama) kurang.push("nama");
+    if (!v.hp) kurang.push("nomor HP");
+    if (!v.motor) kurang.push("jenis motor");
+    if (!v.layanan) kurang.push("layanan");
+    if (!v.tgl) kurang.push("tanggal");
+    if (!v.jam) kurang.push("jam");
+    if (kurang.length) { err.textContent = "Mohon lengkapi: " + kurang.join(", ") + "."; return; }
+    if (new Date(v.tgl + "T00:00:00").getDay() === 0) { err.textContent = "Hari Minggu bengkel tutup. Silakan pilih hari lain."; return; }
+    if (!WA_NUMBER) { err.textContent = "Nomor WhatsApp bengkel belum diisi (lihat WA_NUMBER di index.html)."; return; }
+    err.textContent = "";
+
+    var pesan = "Halo Sumber Abadi Motor, saya mau reservasi servis.\n\n" +
+      "Nama: " + v.nama + "\nHP: " + v.hp + "\nMotor: " + v.motor +
+      (v.plat ? "\nPlat: " + v.plat : "") +
+      "\nLayanan: " + v.layanan +
+      "\nTanggal: " + fmtTgl(v.tgl) + "\nJam: " + v.jam +
+      (v.catatan ? "\nCatatan: " + v.catatan : "") +
+      "\n\nMohon konfirmasi jadwalnya. Terima kasih.";
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(pesan), "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
