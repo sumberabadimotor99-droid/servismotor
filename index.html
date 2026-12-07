@@ -124,8 +124,10 @@ footer a{color:#fff}
           <label for="jam">Jam</label>
           <select id="jam">
             <option value="">Pilih jam…</option>
-            <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option>
-            <option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option>
+            <option>07:00</option><option>08:00</option><option>09:00</option><option>10:00</option>
+            <option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option>
+            <option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option>
+            <option>19:00</option><option>20:00</option>
           </select>
         </div>
       </div>
@@ -159,10 +161,10 @@ footer a{color:#fff}
     <h2>Jam buka &amp; lokasi</h2>
     <div class="card">
       <table>
-        <tr><td>Senin – Sabtu</td><td>08:00 – 17:00</td></tr>
-        <tr><td>Minggu</td><td>Tutup</td></tr>
+        <tr><td>Senin – Minggu</td><td>06.30 – 21.00</td></tr>
       </table>
-      <p class="hint" style="margin-top:12px">Alamat: <b>[isi alamat bengkel]</b></p>
+      <a class="btn" style="margin-top:16px" href="https://www.google.com/maps/@-0.4698359,117.1388918,10a,75y,266.22h,98.23t/data=!3m7!1e1!3m5!1sT5hML6zbiA6lJNktWJxfsA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-8.234646230002113%26panoid%3DT5hML6zbiA6lJNktWJxfsA%26yaw%3D266.21692605596814!7i16384!8i8192?entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Lihat Lokasi di Google Maps</a>
+      <p class="hint">Telepon / WhatsApp: <a href="https://wa.me/6282225238243" target="_blank" rel="noopener">0822-2523-8243</a></p>
     </div>
   </div>
 </section>
@@ -179,7 +181,7 @@ footer a{color:#fff}
 (function () {
   // ===== ISI NOMOR WHATSAPP BENGKEL DI SINI =====
   // Format internasional tanpa + dan tanpa 0 di depan. Contoh: 0812xxxxxxx -> 62812xxxxxxx
-  var WA_NUMBER = "";
+  var WA_NUMBER = "6282225238243";
   // ==============================================
 
   var $ = function (id) { return document.getElementById(id); };
@@ -214,7 +216,6 @@ footer a{color:#fff}
     if (!v.tgl) kurang.push("tanggal");
     if (!v.jam) kurang.push("jam");
     if (kurang.length) { err.textContent = "Mohon lengkapi: " + kurang.join(", ") + "."; return; }
-    if (new Date(v.tgl + "T00:00:00").getDay() === 0) { err.textContent = "Hari Minggu bengkel tutup. Silakan pilih hari lain."; return; }
     if (!WA_NUMBER) { err.textContent = "Nomor WhatsApp bengkel belum diisi (lihat WA_NUMBER di index.html)."; return; }
     err.textContent = "";
 
