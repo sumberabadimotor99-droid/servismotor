@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumber Abadi Motor</title>
+<meta name="description" content="Servis motor di Sumber Abadi Motor. Chat WhatsApp untuk tanya atau booking, atau datang langsung ke bengkel.">
+<style>
+:root{--red:#e10600;--dark:#0a0a0a;--mid:#444;--bg:#fff;--card:#fff}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--dark);background:var(--bg);line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+header.hero{background:var(--dark);color:#fff;padding:48px 0 56px}
+.brand{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:#fff;background:var(--red);display:inline-block;padding:4px 10px;border-radius:4px;margin-bottom:14px}
+h1{font-size:clamp(1.9rem,7vw,2.8rem);line-height:1.15;margin-bottom:14px}
+.hero p{color:#e5e5e5;font-size:1.05rem;margin-bottom:26px;max-width:34em}
+.btns{display:flex;flex-direction:column;gap:12px}
+@media(min-width:560px){.btns{flex-direction:row}.btns .btn{flex:1}}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1.02rem;text-align:center}
+.btn.wa{background:var(--red);color:#fff}
+.btn.map{background:#fff;color:var(--dark)}
+.shop{background:#fff;border-top:1px solid #e3e3e3}
+.btn.dark{background:var(--dark);color:#fff}
+.btn.ghost{border:2px solid #fff;color:#fff}
+section{padding:44px 0}
+h2{font-size:1.5rem;margin-bottom:6px}
+.sub{color:var(--mid);margin-bottom:22px}
+.grid{display:grid;gap:12px}
+@media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border-radius:14px;padding:18px 18px 16px;border:1px solid #e3e3e3;border-top:4px solid var(--red)}
+.card h3{font-size:1.05rem;margin-bottom:4px}
+.card p{color:var(--mid);font-size:.97rem}
+.ico{font-size:1.5rem;margin-bottom:6px}
+ol{padding-left:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+ol li{counter-increment:s;background:#fff;border:1px solid #e3e3e3;border-radius:14px;padding:16px 16px 16px 60px;position:relative}
+ol li::before{content:counter(s);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;display:grid;place-items:center}
+.cta{background:var(--dark);color:#fff;border-top:6px solid var(--red);text-align:center;padding:44px 0}
+.cta h2{margin-bottom:8px}
+.cta p{margin-bottom:22px;opacity:.95}
+.cta .btns{max-width:420px;margin:0 auto}
+footer{background:var(--red);color:#fff;padding:28px 0;text-align:center;font-size:.92rem}
+footer a{color:#fff}
+footer p+p{margin-top:6px}
+@media(prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">Sumber Abadi Motor</div>
+    <h1>Servis motor tanpa ribet, langsung tanya lewat WhatsApp.</h1>
+    <p>Motor bermasalah atau waktunya servis rutin? Chat kami dulu, ceritakan keluhannya, lalu datang ke bengkel.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/6282225238243?text=Halo%20Sumber%20Abadi%20Motor%2C%20saya%20mau%20tanya%20servis%20motor." target="_blank" rel="noopener">Chat WhatsApp</a>
+      <a class="btn map" href="https://www.google.com/maps/@-0.4698359,117.1388918,10a,75y,266.22h,98.23t/data=!3m7!1e1!3m5!1sT5hML6zbiA6lJNktWJxfsA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-8.234646230002113%26panoid%3DT5hML6zbiA6lJNktWJxfsA%26yaw%3D266.21692605596814!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Lihat Lokasi di Maps</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Layanan bengkel</h2>
+    <p class="sub">Tanyakan langsung via WhatsApp untuk kepastian layanan dan estimasi biaya.</p>
+    <div class="grid">
+      <div class="card"><div class="ico" aria-hidden="true">🛠️</div><h3>Servis rutin</h3><p>Pengecekan berkala supaya motor tetap awet dan aman dipakai.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🛢️</div><h3>Ganti oli</h3><p>Ganti oli dan cek kondisi mesin saat servis.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🔧</div><h3>Perbaikan & sparepart</h3><p>Ceritakan keluhan motor kamu, kami bantu cari penyebabnya.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">💬</div><h3>Konsultasi dulu</h3><p>Bingung motor perlu apa? Tanya dulu lewat chat, gratis.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="shop">
+  <div class="wrap">
+    <h2>Toko sparepart lengkap</h2>
+    <p class="sub">Butuh sparepart motor? Beli langsung di toko, atau pesan online lewat Shopee.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/6282225238243?text=Halo%20Sumber%20Abadi%20Motor%2C%20saya%20mau%20tanya%20stok%20sparepart." target="_blank" rel="noopener">Tanya Stok via WhatsApp</a>
+      <a class="btn dark" href="https://id.shp.ee/raTwVBjE" target="_blank" rel="noopener"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 10h20l-1.4 17a2 2 0 0 1-2 1.8H9.4a2 2 0 0 1-2-1.8L6 10z" fill="#ee4d2d"/><path d="M11 12v-1.5a5 5 0 0 1 10 0V12" fill="none" stroke="#ee4d2d" stroke-width="2.4" stroke-linecap="round"/><path d="M19.2 17.6c-.6-1-1.8-1.6-3.2-1.6-1.7 0-2.9.9-2.9 2.1 0 1.3 1.2 1.8 2.9 2.2 1.6.4 2.9.8 2.9 2.2 0 1.2-1.2 2.1-2.9 2.1-1.5 0-2.7-.7-3.3-1.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>Beli Online di Shopee</a>
+    </div>
+  </div>
+</section>
+
+<section style="background:#f3f3f3">
+  <div class="wrap">
+    <h2>Cara servis</h2>
+    <p class="sub">Tiga langkah saja.</p>
+    <ol>
+      <li><strong>Chat WhatsApp</strong><br>Sebutkan jenis motor dan keluhannya.</li>
+      <li><strong>Datang ke bengkel</strong><br>Buka lokasi lewat Google Maps.</li>
+      <li><strong>Motor dikerjakan</strong><br>Kamu dikabari sebelum ada pekerjaan tambahan.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Siap servis motor?</h2>
+    <p>Kirim pesan sekarang, kami balas secepatnya.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/6282225238243?text=Halo%20Sumber%20Abadi%20Motor%2C%20saya%20mau%20booking%20servis." target="_blank" rel="noopener">Booking via WhatsApp</a>
+      <a class="btn ghost" href="https://instagram.com/sumberabadi.official" target="_blank" rel="noopener">Instagram @sumberabadi.official</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Sumber Abadi Motor</strong></p>
+    <p>WhatsApp: <a href="https://wa.me/6282225238243" target="_blank" rel="noopener">0822-2523-8243</a> · IG: <a href="https://instagram.com/sumberabadi.official" target="_blank" rel="noopener">@sumberabadi.official</a></p>
+  </div>
+</footer>
+<script>
+/* Di HP: buka aplikasi WhatsApp langsung ke room chat. Cadangan: wa.me */
+(function(){
+  if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent))return;
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var t=new URL(a.href).searchParams.get('text')||'';
+      var app='whatsapp://send?phone=6282225238243'+(t?'&text='+encodeURIComponent(t):'');
+      var left=false,f=function(){left=true};
+      document.addEventListener('visibilitychange',f,{once:true});
+      window.addEventListener('pagehide',f,{once:true});
+      window.location.href=app;
+      setTimeout(function(){if(!left&&!document.hidden){window.location.href=a.href}},1800);
+    });
+  });
+})();
+</script>
+</body>
+</html>
